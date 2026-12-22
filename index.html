@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Mobile Detailing | Book Your Detail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">ROAM<span>RINSE</span></a>
+      <nav class="nav-links">
+        <a href="#packages">Packages</a>
+        <a href="#results">Our Work</a>
+        <a href="#book">Book Now</a>
+      </nav>
+      <a href="#book" class="btn btn-primary">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge">Mobile Auto Detailing • We Come To You</span>
+      <h1>Showroom Shine, Right in Your Driveway.</h1>
+      <p>Professional interior deep cleaning and exterior hand washes. Affordable packages tailored for daily drivers, family SUVs, and weekend rides.</p>
+      <div class="hero-buttons">
+        <a href="#book" class="btn btn-primary btn-lg">Book Your Detail</a>
+        <a href="#packages" class="btn btn-outline btn-lg">View Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Packages -->
+  <section id="packages" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, Honest Packages</h2>
+        <p>Starting prices for Sedans. Add $25–$40 for SUVs & Trucks.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Package 1 -->
+        <div class="card">
+          <div>
+            <h3>Express Refresh</h3>
+            <p class="card-subtitle">Quick maintenance clean inside and out.</p>
+            <div class="price">$89<span> / starting</span></div>
+            <ul class="feature-list">
+              <li>Foam hand wash & microfiber dry</li>
+              <li>Wheel & tire deep clean + shine</li>
+              <li>Full interior vacuum</li>
+              <li>Wipe down of dash & door panels</li>
+              <li>Streak-free interior/exterior glass</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline btn-full">Select Express</a>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="card card-featured">
+          <span class="popular-tag">Most Popular</span>
+          <div>
+            <h3>Full Interior & Exterior</h3>
+            <p class="card-subtitle">Our complete bumper-to-bumper reset.</p>
+            <div class="price">$169<span> / starting</span></div>
+            <ul class="feature-list">
+              <li>Everything in Express Refresh</li>
+              <li>Steam clean & sanitize all plastics</li>
+              <li>Carpet & seat shampoo / stain extraction</li>
+              <li>Leather conditioning & UV protection</li>
+              <li>Spray wax sealant (3-month protection)</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-primary btn-full">Select Full Detail</a>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="card">
+          <div>
+            <h3>Interior Deep Rescue</h3>
+            <p class="card-subtitle">For heavy pet hair, spills, and buildup.</p>
+            <div class="price">$139<span> / starting</span></div>
+            <ul class="feature-list">
+              <li>Deep vacuum & pet hair removal</li>
+              <li>Hot water extraction on seats & mats</li>
+              <li>Headliner spot cleaning</li>
+              <li>Air vents, cupholders & crevices brushed</li>
+              <li>Odor neutralizer treatment</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline btn-full">Select Interior Rescue</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="results" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Recent Transformations</h2>
+        <p>Real results from local vehicles.</p>
+      </div>
+      <div class="grid-3">
+        <div class="photo-box">[Photo 1: Interior Seat Extraction]</div>
+        <div class="photo-box">[Photo 2: Glossy Exterior Wash]</div>
+        <div class="photo-box">[Photo 3: Wheel & Tire Detail]</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="book" class="section">
+    <div class="container">
+      <div class="form-wrapper">
+        <div class="form-header">
+          <h2>Request an Appointment</h2>
+          <p>Fill this out and we will text you back within an hour to confirm.</p>
+        </div>
+
+        <form action="#" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" class="form-control" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" class="form-control" required placeholder="(555) 123-4567">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Vehicle Year / Make / Model</label>
+              <input type="text" class="form-control" required placeholder="e.g. 2021 Honda Civic">
+            </div>
+            <div class="form-group">
+              <label>Select Package</label>
+              <select class="form-control">
+                <option>Express Refresh ($89+)</option>
+                <option>Full Interior & Exterior ($169+)</option>
+                <option>Interior Deep Rescue ($139+)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Preferred Day or Notes</label>
+            <textarea rows="3" class="form-control" placeholder="Saturday morning works best. Has some dog hair in the back."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Send Booking Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Apex Mobile Detailing. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
