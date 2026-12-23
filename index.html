@@ -11,8 +11,8 @@
   <!-- Header -->
   <header class="header">
     <div class="container nav">
-      <a href="#" class="logo">APEX<span>DETAILING</span></a>
-      <a href="#book" class="btn btn-primary">Book a Detail</a>
+      <a href="index.html" class="logo">APEX<span>DETAILING</span></a>
+      <a href="book.html" class="btn btn-primary">Book a Detail</a>
     </div>
   </header>
 
@@ -24,7 +24,7 @@
       <p>Professional interior deep cleaning, exterior hand washes, and paint protection across Pennsylvania. Pick your package and request your appointment below.</p>
       <div class="hero-btns">
         <a href="#packages" class="btn btn-outline">View Packages</a>
-        <a href="#book" class="btn btn-primary">Get Free Quote</a>
+        <a href="book.html" class="btn btn-primary">Get Free Quote</a>
       </div>
     </div>
   </section>
@@ -45,7 +45,7 @@
             <li>✓ Spray ceramic sealant (3-month shine)</li>
             <li>✓ Streak-free exterior windows</li>
           </ul>
-          <a href="#book" class="btn btn-outline btn-full select-pkg" data-pkg="Exterior Wash & Wax ($75+)">Select Package</a>
+          <a href="book.html?pkg=Exterior%20Wash%20%26%20Wax%20(%2475%2B)" class="btn btn-outline btn-full">Select Package</a>
         </div>
 
         <!-- Package 2 -->
@@ -59,7 +59,7 @@
             <li>✓ Carpet & seat stain shampoo</li>
             <li>✓ Leather conditioning & UV dash protect</li>
           </ul>
-          <a href="#book" class="btn btn-primary btn-full select-pkg" data-pkg="Full Showroom Detail ($160+)">Select Package</a>
+          <a href="book.html?pkg=Full%20Showroom%20Detail%20(%24160%2B)" class="btn btn-primary btn-full">Select Package</a>
         </div>
 
         <!-- Package 3 -->
@@ -73,59 +73,8 @@
             <li>✓ Door jambs, vents & console scrubbed</li>
             <li>✓ Odor eliminator & interior glass</li>
           </ul>
-          <a href="#book" class="btn btn-outline btn-full select-pkg" data-pkg="Interior Deep Clean ($100+)">Select Package</a>
+          <a href="book.html?pkg=Interior%20Deep%20Clean%20(%24100%2B)" class="btn btn-outline btn-full">Select Package</a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Booking Form -->
-  <section id="book" class="section section-alt">
-    <div class="container">
-      <div class="form-box">
-        <h2>Request Your Appointment</h2>
-        <p class="subtitle">Tell us about your vehicle and preferred day. We'll text or email to confirm.</p>
-
-        <form id="booking-form" action="https://web3forms.com" method="POST">
-          <!-- Replace with your client's Web3Forms key -->
-          <input type="hidden" name="access_key" value="YOUR_CLIENT_WEB3FORMS_KEY">
-          <input type="hidden" name="subject" value="New Auto Detailing Booking Request!">
-
-          <div class="form-row">
-            <div class="form-group">
-              <label>Your Name</label>
-              <input type="text" name="Customer_Name" class="input" required placeholder="John Smith">
-            </div>
-            <div class="form-group">
-              <label>Phone Number (for texts)</label>
-              <input type="tel" name="Phone_Number" class="input" required placeholder="(555) 234-5678">
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label>Vehicle Year, Make & Model</label>
-              <input type="text" name="Vehicle" class="input" required placeholder="2021 Honda Accord / Ford F-150">
-            </div>
-            <div class="form-group">
-              <label>Select Package</label>
-              <select name="Package" id="package-select" class="input">
-                <option value="Exterior Wash & Wax ($75+)">Exterior Wash & Wax ($75+)</option>
-                <option value="Full Showroom Detail ($160+)" selected>Full Showroom Detail ($160+)</option>
-                <option value="Interior Deep Clean ($100+)">Interior Deep Clean ($100+)</option>
-                <option value="Custom Quote / Pet Hair / Paint Correction">Custom Quote / Other</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label>City / Address & Extra Notes</label>
-            <textarea name="Notes" rows="3" class="input" placeholder="Town (e.g. Pottstown), preferred day of the week, pet hair, stains..."></textarea>
-          </div>
-
-          <button type="submit" id="submit-btn" class="btn btn-primary btn-full">Request My Detail</button>
-          <p id="form-status" class="status-msg"></p>
-        </form>
       </div>
     </div>
   </section>
